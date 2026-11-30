@@ -1,0 +1,13 @@
+.gradle/
+build/
+ledger-data/
+example-data/
+*.mv.db
+*.trace.db
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+output/
