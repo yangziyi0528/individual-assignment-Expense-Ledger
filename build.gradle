@@ -30,8 +30,15 @@ tasks.withType(JavaCompile).configureEach {
     options.encoding = 'UTF-8'
 }
 
+def packagedLedger = tasks.named('bootJar').flatMap { it.archiveFile }
+
 tasks.named('test') {
     useJUnitPlatform()
+    dependsOn tasks.named('bootJar')
+    inputs.file(packagedLedger).withPropertyName('packagedLedger')
+    doFirst {
+        systemProperty 'ledger.test.jar', packagedLedger.get().asFile.absolutePath
+    }
     finalizedBy tasks.named('jacocoTestReport')
 }
 
