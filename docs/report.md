@@ -18,8 +18,8 @@ The development workflow covers Gradle setup, the domain model, H2 persistence, 
 
 ## Demonstration and submission
 
-Use the [submission tag](https://github.com/yangziyi0528/individual-assignment-Expense-Ledger/tree/ca1-submission) to check out the assignment. The [command-line rehearsal](demonstration.md) records and filters sample expenses and locates the test, coverage, and static-analysis reports. The submitted PDF lists the verified commit and displays the results.
+Use the [submission tag](https://github.com/yangziyi0528/individual-assignment-Expense-Ledger/tree/ca1-submission) to check out the assignment. The [command-line rehearsal](demonstration.md) records and filters sample expenses and locates the test, coverage, and static-analysis reports. The [experiment report (PDF)](Expense-Ledger-Report.pdf) lists the application verification commit and includes the results.
 
-## References and assistance
+## References
 
-See the [README](../README.md#references) for the tool documentation. The submitted PDF includes the assistance disclosure in Section 8. The Git metadata records the account used to create the commits.
+See the [README](../README.md#references) for the tool documentation. The [experiment report](Expense-Ledger-Report.pdf) includes the assistance disclosure on its final page.

@@ -1,3 +1,4 @@
 gradlew text eol=lf
 gradlew.bat text eol=crlf
 *.jar binary
+docs/Expense-Ledger-Report.pdf binary
